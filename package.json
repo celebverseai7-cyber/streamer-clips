@@ -1,0 +1,25 @@
+{
+  "name": "streamer-clips",
+  "version": "1.0.0",
+  "description": "AI-powered highlight clip generator for YouTube streams",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "export": "next export",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "next": "^13.4.0",
+    "axios": "^1.4.0",
+    "react-toastify": "^9.1.3",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.43.0",
+    "eslint-config-next": "^13.4.0"
+  }
+}
